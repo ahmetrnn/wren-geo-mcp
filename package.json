@@ -50,7 +50,7 @@
   "homepage": "https://wrengeo.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ahmetrnn/wren-geo-mcp.git"
+    "url": "git+https://github.com/ahmetrnn/wren-geo-mcp.git"
   },
   "bugs": {
     "email": "hello@wrengeo.com"
