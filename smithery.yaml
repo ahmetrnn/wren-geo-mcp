@@ -1,0 +1,27 @@
+# Smithery configuration: https://smithery.ai/docs/build/project-config
+# Runs the zero-dependency stdio server. 6 free GEO tools and 4 built-in prompts work locally with no key;
+# a key unlocks the 9 Wren GEO account tools (listed either way). Clients that support remote servers can instead
+# connect to https://wrengeo.com/api/mcp with 1-click OAuth (no key to copy).
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      wrenApiKey:
+        type: string
+        description: >-
+          Optional. Without a key, 6 free zero-key GEO tools work locally (local repo GEO audit, AI crawler check, page
+          audit, competitor comparison, llms.txt generator, JSON-LD generator) plus 4 built-in prompts (geo-audit-site,
+          geo-beat-competitor, geo-create-llms-txt, geo-fix-this-repo). Adding your Wren GEO API key (starts with
+          wren_live_, Settings -> API) unlocks the 9 account tools: a free live 3-question ChatGPT check, shareable audit
+          cards with a README badge, live ChatGPT buyer-question reports, cited sources, page tasks, verify and IndexNow.
+          Or skip the key: add https://wrengeo.com/api/mcp as a remote server and sign in with 1-click OAuth.
+          Tracking is ChatGPT only. Plans: $1 for 24 hours, then $29 Starter or $49 Pro a month
+          (https://wrengeo.com/pricing).
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/wren-mcp-proxy.mjs'],
+      env: config.wrenApiKey ? { WREN_API_KEY: config.wrenApiKey } : {}
+    })
+  exampleConfig: {}

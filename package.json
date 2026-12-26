@@ -1,0 +1,61 @@
+{
+  "name": "wren-geo-mcp",
+  "version": "1.3.0",
+  "mcpName": "io.github.ahmetrnn/wren-geo-mcp",
+  "description": "Free GEO tools for ChatGPT visibility in any MCP client: local repo GEO audit, AI crawler check, page audit, competitor comparison, llms.txt generator and JSON-LD, plus 4 built-in prompts and 9 Wren GEO account tools (1-click OAuth or WREN_API_KEY). Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "wren-geo-mcp": "bin/wren-mcp-proxy.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "LICENSE",
+    "smithery.yaml",
+    "server.json",
+    "glama.json"
+  ],
+  "scripts": {
+    "test": "node test.mjs",
+    "tools": "node bin/wren-mcp-proxy.mjs --list-tools --markdown"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "chatgpt",
+    "geo",
+    "generative-engine-optimization",
+    "ai-visibility",
+    "cursor",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "robots-txt",
+    "json-ld",
+    "schema-org",
+    "seo-audit",
+    "llms-txt",
+    "llms-txt-generator",
+    "competitor-analysis",
+    "mcp-prompts",
+    "repo-audit",
+    "sitemap",
+    "oauth"
+  ],
+  "homepage": "https://wrengeo.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ahmetrnn/wren-geo-mcp.git"
+  },
+  "bugs": {
+    "email": "hello@wrengeo.com"
+  },
+  "author": "Rnify Limited (Wren GEO) <hello@wrengeo.com> (https://wrengeo.com)",
+  "license": "MIT",
+  "dependencies": {}
+}
