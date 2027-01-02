@@ -1,5 +1,7 @@
 # wren-geo-mcp
 
+[![Verify](https://github.com/ahmetrnn/wren-geo-mcp/actions/workflows/verify.yml/badge.svg)](https://github.com/ahmetrnn/wren-geo-mcp/actions/workflows/verify.yml)
+
 **GEO checks for ChatGPT inside your editor.** An MCP server for Cursor, Claude Code, Antigravity, Codex or any MCP
 client. It works the moment you add it: **6 free tools and 4 ready-made prompts run locally with no signup and no API
 key**, including a read-only GEO audit of the repo you have open. Sign in to Wren GEO (1-click OAuth, or an API key) and
