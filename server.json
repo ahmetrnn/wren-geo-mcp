@@ -1,5 +1,5 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ahmetrnn/wren-geo-mcp",
   "title": "Wren GEO",
   "description": "Free GEO tools for ChatGPT visibility: repo audit, AI crawler check, page audit, llms.txt, JSON-LD.",
